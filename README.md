@@ -1,5 +1,9 @@
 # Build the best Rubik's Cube solver, 29 November 2026
 
+![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)
+![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/gsinggih94/rubiks-cube-solver-01-run-20261129/rank.svg)
+![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/gsinggih94/rubiks-cube-solver-01-run-20261129/reward.svg)
+
 Entry for the make.fun bounty
 [Build the best Rubik's Cube solver, 29 November 2026](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
 ($175 USDC, entries close 2026-12-02T12:00:00Z).
